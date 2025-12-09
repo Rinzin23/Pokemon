@@ -1,0 +1,119 @@
+body { 
+    margin: 0;
+   font-family: Poppins, sans-serif; 
+  }
+a { color: #fff; }
+
+.bottom-note { text-align:center;
+   color:white; }
+.bottom-note a { color: #fff; 
+  text-decoration: underline;
+ }
+.gradient-bg {
+  background: linear-gradient(135deg, #ffcb05, #ff5757, #6aa8ff);
+  background-size: 400% 400%;
+  animation: gradient 12s ease infinite;
+}
+@keyframes gradient {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+.navbar {
+  display: flex;
+   justify-content: space-between; 
+   align-items: center;
+  padding: 15px 40px; 
+  background: rgba(255,255,255,0.2); 
+  backdrop-filter: blur(6px);
+}
+.navbar a { margin: 0 15px; 
+            color: white; 
+            text-decoration: none;
+           font-weight: bold; 
+  }
+.logo { 
+     color: white; 
+}
+.hero { text-align: center;
+padding: 80px 20px;
+color: white;
+   }
+.section-title { color: white; 
+  text-align: center;
+   margin-top: 30px;
+   }
+.pokemon-grid {
+  display: grid;
+   grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 20px; padding: 20px;
+}
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+.pokemon-card { transition: transform .3s; }
+.pokemon-card:hover { transform: scale(1.08); }
+.btn {
+  padding: 12px 25px; 
+  border: none; 
+  border-radius: 10px;
+  background: white; 
+  cursor: pointer;
+ font-weight: bold;
+  margin: 20px auto; 
+  display: block;
+  transition: .3s;
+}
+.btn:hover { transform: scale(1.1); }
+.form-box { display: flex; 
+flex-direction: column; 
+width: 300px; 
+margin: auto; 
+gap: 15px; 
+}
+textarea, input { padding: 10px; 
+border-radius: 8px; 
+border: none; 
+}
+.sideways {
+  display: flex;
+  gap: 20px; /* spacing */
+  list-style: none;
+}
+.team-list {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.team-card {
+    width: 300px;
+    background: rgba(255, 255, 255, 0.25);
+    padding: 20px;
+    border-radius: 20px;
+    text-align: center;
+    color: black;
+    backdrop-filter: blur(6px);
+    transition: 0.3s;
+}
+
+.team-card:hover {
+    background: rgba(255, 255, 255, 0.45);
+    transform: translateY(-8px);
+}
+
+.team-card .email {
+    font-weight: bold;
+    margin-bottom: 8px;
+    background: #ffeb3b;
+    padding: 5px 8px;
+    border-radius: 8px;
+    display: inline-block;
+}
+
+

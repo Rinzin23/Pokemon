@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Feedback</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="gradient-bg">
+<header>
+  <nav class="navbar">
+    <h2 class="logo">PokéWorld</h2>
+    <div class="links">
+      <a href="index.html">Home</a>
+    </div>
+  </nav>
+</header>
+
+<h1 class="section-title">Feedback</h1>
+<form class="form-box card" onsubmit="return validateFeedback()">
+  <input type="email" id="email" placeholder="Enter your email (Required)" required>
+  <textarea id="feedback" placeholder="Write your feedback"></textarea>
+  <button class="btn">Submit</button>
+</form>
+
+<script>
+function validateFeedback() {
+    const email = document.getElementById("email").value;
+    if (!email) {
+        alert("Email is required before submitting feedback!");
+        return false;
+    }
+    alert("Feedback submitted successfully!");
+    return true;
+}
+</script>
+
+</body>
+</html>
